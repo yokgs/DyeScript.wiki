@@ -1,5 +1,3 @@
-# Style keyword
-
 `style` is used to define elements properties
 
 ### syntaxe 
