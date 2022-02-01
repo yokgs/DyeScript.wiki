@@ -45,7 +45,8 @@ open global
 >> &b
 ```
 global and bluedye are opened in read-only mode 
-if some global and bluedye values share the same key name, the compiler always uses the value of the directory opened first. 
+
+if some global and bluedye values share the same key names, the compiler always uses the value of the directory opened first. 
 
 this script produces
 ```
