@@ -12,7 +12,9 @@ style div color &mycolor
 `open` : open directory global in read and write mode
 
 `set` : assign the value "#007BFF" to `mycolor` in `global`
+
 `style` : set the color of `div` to "#007BFF"
+
 `^` : refers to the the value above.
 
 
