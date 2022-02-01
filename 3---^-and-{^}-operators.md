@@ -1,5 +1,3 @@
-# ^ and {^} operators
-
 ^ and {^} are used to avoid repeating keywords and keep the size of the script reasonable
 
 the following scripts present some use cases of the operators
