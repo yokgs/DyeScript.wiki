@@ -2,12 +2,16 @@
 
 ## First Script
 
+### style.dye
+
 ```dye
 open global
 set mycolor #007BFF
 style div color &mycolor
 ^ button backgroundColor ^
 ```
+
+### hints
 
 `open` : open directory global in read and write mode
 
@@ -17,7 +21,7 @@ style div color &mycolor
 
 `^` : refers to the the value above.
 
-
+### compiled script
 ```css
 div {
   color: #007BFF;
